@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "role": "Full Stack Developer in MERN Stack",
+    "organisation": "Systems Ltd",
+    "startDate": "july,2025",
+    "endDate": "august,2025",
+    "location": "Faisalabad",
+    "experiences": [
+      "Worked on MERN project"
+    ]
+  },
+  {
+    "id": 2,
+    "role": "Full Stack Trainee",
+    "organisation": "Techsol",
+    "startDate": "january,2025",
+    "endDate": "march,2025",
+    "location": "Faisalabad",
+    "experiences": [
+      "Worked on React.js and php"
+     
+    ]
+  }
+]
